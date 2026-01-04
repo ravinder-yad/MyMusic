@@ -1,0 +1,134 @@
+[
+    {
+        "id": 1,
+        "title": "Chaleya",
+        "artist": "Arijit Singh",
+        "album": "Jawan",
+        "category": "romantic",
+        "artistImage": "https://c.saavncdn.com/artists/Arijit_Singh_002_20230323062147_500x500.jpg",
+        "songImage": "https://c.saavncdn.com/026/Chaleya-From-Jawan-Hindi-2023-20230814014337-500x500.jpg",
+        "audioFile": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+        "duration": 180
+    },
+    {
+        "id": 2,
+        "title": "Heeriye",
+        "artist": "Arijit Singh",
+        "album": "Heeriye",
+        "category": "trending",
+        "artistImage": "https://c.saavncdn.com/artists/Arijit_Singh_002_20230323062147_500x500.jpg",
+        "songImage": "https://c.saavncdn.com/022/Heeriye-feat-Arijit-Singh-Hindi-2023-20230928050405-500x500.jpg",
+        "audioFile": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+        "duration": 200
+    },
+    {
+        "id": 3,
+        "title": "Kesariya",
+        "artist": "Arijit Singh",
+        "album": "Brahmastra",
+        "category": "romantic",
+        "artistImage": "https://c.saavncdn.com/artists/Arijit_Singh_002_20230323062147_500x500.jpg",
+        "songImage": "https://c.saavncdn.com/191/Kesariya-From-Brahmastra-Hindi-2022-20220717092820-500x500.jpg",
+        "audioFile": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+        "duration": 250
+    },
+    {
+        "id": 4,
+        "title": "Desi Kalakaar",
+        "artist": "Yo Yo Honey Singh",
+        "album": "Desi Kalakaar",
+        "category": "party",
+        "artistImage": "https://c.saavncdn.com/artists/Yo_Yo_Honey_Singh_002_20221216102650_500x500.jpg",
+        "songImage": "https://c.saavncdn.com/431/Desi-Kalakaar-Hindi-2014-500x500.jpg",
+        "audioFile": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+        "duration": 210
+    },
+    {
+        "id": 5,
+        "title": "Brown Munde",
+        "artist": "AP Dhillon",
+        "album": "Brown Munde",
+        "category": "punjabi",
+        "artistImage": "https://c.saavncdn.com/artists/AP_Dhillon_002_20201216104603_500x500.jpg",
+        "songImage": "https://c.saavncdn.com/464/Brown-Munde-Punjabi-2020-20200918063628-500x500.jpg",
+        "audioFile": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",
+        "duration": 240
+    },
+    {
+        "id": 6,
+        "title": "Apna Bana Le",
+        "artist": "Arijit Singh",
+        "album": "Bhediya",
+        "category": "romantic",
+        "artistImage": "https://c.saavncdn.com/artists/Arijit_Singh_002_20230323062147_500x500.jpg",
+        "songImage": "https://c.saavncdn.com/815/Bhediya-Hindi-2022-20221206104339-500x500.jpg",
+        "audioFile": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3",
+        "duration": 220
+    },
+    {
+        "id": 7,
+        "title": "52 Gaj Ka Daman",
+        "artist": "Renuka Panwar",
+        "album": "Haryanvi Hits",
+        "category": "haryanvi",
+        "artistImage": "https://c.saavncdn.com/artists/Renuka_Panwar_20201007054238_500x500.jpg",
+        "songImage": "https://c.saavncdn.com/897/52-Gaj-Ka-Daman-Haryanvi-2020-20201002164936-500x500.jpg",
+        "audioFile": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3",
+        "duration": 180
+    },
+    {
+        "id": 8,
+        "title": "Gypsy",
+        "artist": "G.D. Kaur",
+        "album": "Haryanvi",
+        "category": "haryanvi",
+        "artistImage": "https://c.saavncdn.com/artists/G_D_Kaur_20220616182103_500x500.jpg",
+        "songImage": "https://c.saavncdn.com/001/Gypsy-Haryanvi-2022-20220524103144-500x500.jpg",
+        "audioFile": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3",
+        "duration": 195
+    },
+    {
+        "id": 9,
+        "title": "Maan Meri Jaan",
+        "artist": "King",
+        "album": "Champagne Talk",
+        "category": "trending",
+        "artistImage": "https://c.saavncdn.com/artists/King_002_20220921062608_500x500.jpg",
+        "songImage": "https://c.saavncdn.com/734/Champagne-Talk-Hindi-2022-20221008011951-500x500.jpg",
+        "audioFile": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3",
+        "duration": 215
+    },
+    {
+        "id": 10,
+        "title": "Sadqay",
+        "artist": "Aashir Wajahat",
+        "album": "Sad",
+        "category": "sad",
+        "artistImage": "https://c.saavncdn.com/artists/Aashir_Wajahat_20220111165432_500x500.jpg",
+        "songImage": "https://c.saavncdn.com/264/Sadqay-Urdu-2024-20240201053641-500x500.jpg",
+        "audioFile": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3",
+        "duration": 240
+    },
+    {
+        "id": 11,
+        "title": "Chaudhary",
+        "artist": "Mame Khan",
+        "album": "Coke Studio",
+        "category": "rajasthani",
+        "artistImage": "https://c.saavncdn.com/artists/Mame_Khan_20191122092955_500x500.jpg",
+        "songImage": "https://c.saavncdn.com/153/Coke-Studio-at-MTV-Season-2-Episode-3-Hindi-2012-20221208003608-500x500.jpg",
+        "audioFile": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3",
+        "duration": 300
+    },
+    {
+        "id": 12,
+        "title": "Tum Hi Ho",
+        "artist": "Arijit Singh",
+        "album": "Aashiqui 2",
+        "category": "sad",
+        "artistImage": "https://c.saavncdn.com/artists/Arijit_Singh_002_20230323062147_500x500.jpg",
+        "songImage": "https://c.saavncdn.com/989/Aashiqui-2-Hindi-2013-500x500.jpg",
+        "audioFile": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3",
+        "duration": 260
+    }
+]
